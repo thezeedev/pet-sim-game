@@ -1,0 +1,334 @@
+[gd_scene load_steps=40 format=3 uid="uid://ci5fpcm6w2mw8"]
+
+[ext_resource type="Texture2D" uid="uid://b8okij0m3vvsa" path="res://pet_spritesheets.png" id="1_glv2v"]
+[ext_resource type="Texture2D" uid="uid://ida4kjlbxeoq" path="res://Dirty.png" id="1_trn2v"]
+[ext_resource type="Texture2D" uid="uid://mafjrw3c36yj" path="res://Happy.png" id="1_uu6xs"]
+[ext_resource type="Texture2D" uid="uid://k1iowgh14f5" path="res://Hungry.png" id="3_03owx"]
+[ext_resource type="Script" uid="uid://by7q88cfkha7i" path="res://animated_sprite_2d.gd" id="3_r0du0"]
+[ext_resource type="Texture2D" uid="uid://8ejyg1cyo05q" path="res://Sad.png" id="5_wkp8b"]
+[ext_resource type="Texture2D" uid="uid://crtyempf5b16l" path="res://Sleepy.png" id="6_20pc6"]
+[ext_resource type="Texture2D" uid="uid://dfdfnb76ca2y5" path="res://Thirsty.png" id="7_5vvyt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6i3y"]
+atlas = ExtResource("1_trn2v")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2ibq"]
+atlas = ExtResource("1_trn2v")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j4qnp"]
+atlas = ExtResource("1_trn2v")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fpfj3"]
+atlas = ExtResource("1_trn2v")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fos0i"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3dxm6"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgr22"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trn2v"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03owx"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkp8b"]
+atlas = ExtResource("1_uu6xs")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sc1dx"]
+atlas = ExtResource("3_03owx")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjvhd"]
+atlas = ExtResource("3_03owx")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tuhn"]
+atlas = ExtResource("3_03owx")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2gh4u"]
+atlas = ExtResource("3_03owx")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glv2v"]
+atlas = ExtResource("1_glv2v")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uu6xs"]
+atlas = ExtResource("1_glv2v")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r0du0"]
+atlas = ExtResource("1_glv2v")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cm0pq"]
+atlas = ExtResource("1_glv2v")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_devvj"]
+atlas = ExtResource("5_wkp8b")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3b0ty"]
+atlas = ExtResource("5_wkp8b")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bg4s2"]
+atlas = ExtResource("5_wkp8b")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhcpw"]
+atlas = ExtResource("5_wkp8b")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mxvw5"]
+atlas = ExtResource("6_20pc6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrxkg"]
+atlas = ExtResource("6_20pc6")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqvbp"]
+atlas = ExtResource("6_20pc6")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hri7i"]
+atlas = ExtResource("6_20pc6")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3rk5"]
+atlas = ExtResource("7_5vvyt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5mvff"]
+atlas = ExtResource("7_5vvyt")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oye8v"]
+atlas = ExtResource("7_5vvyt")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40n85"]
+atlas = ExtResource("7_5vvyt")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_trn2v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6i3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2ibq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j4qnp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fpfj3")
+}],
+"loop": true,
+"name": &"Dirty",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_fos0i")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_3dxm6")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_lgr22")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_trn2v")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_03owx")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_wkp8b")
+}],
+"loop": true,
+"name": &"Happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sc1dx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjvhd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tuhn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2gh4u")
+}],
+"loop": true,
+"name": &"Hungry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_glv2v")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_uu6xs")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_r0du0")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_cm0pq")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_devvj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3b0ty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bg4s2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhcpw")
+}],
+"loop": true,
+"name": &"Sad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mxvw5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrxkg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sqvbp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hri7i")
+}],
+"loop": true,
+"name": &"Sleepy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_w3rk5")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_5mvff")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_oye8v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40n85")
+}],
+"loop": true,
+"name": &"Thirsty",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(148, 165)
+scale = Vector2(2, 1.8125)
+sprite_frames = SubResource("SpriteFrames_trn2v")
+animation = &"Thirsty"
+script = ExtResource("3_r0du0")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Pet" type="Button" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.014
+anchor_top = -0.007
+anchor_right = 0.028
+anchor_bottom = -0.001
+offset_left = -16.128
+offset_top = 5.536
+offset_right = 1.744
+offset_bottom = 32.648
+text = "Pet"
+
+[node name="Feed" type="Button" parent="CanvasLayer"]
+offset_left = 39.0
+offset_top = 1.0
+offset_right = 84.0
+offset_bottom = 32.0
+text = "Feed"
+
+[node name="Drink" type="Button" parent="CanvasLayer"]
+offset_left = 88.0
+offset_right = 139.0
+offset_bottom = 31.0
+text = "Drink"
+
+[node name="Bath" type="Button" parent="CanvasLayer"]
+offset_left = 253.0
+offset_top = 1.0
+offset_right = 298.0
+offset_bottom = 32.0
+text = "Bath"
+
+[node name="Play" type="Button" parent="CanvasLayer"]
+offset_left = 205.0
+offset_top = 1.0
+offset_right = 246.0
+offset_bottom = 32.0
+text = "Play"
+
+[node name="Story" type="Button" parent="CanvasLayer"]
+offset_top = 78.0
+offset_right = 50.0
+offset_bottom = 109.0
+text = "Story"
+
+[node name="Go Outside" type="Button" parent="CanvasLayer"]
+offset_left = 1.0
+offset_top = 39.0
+offset_right = 96.0
+offset_bottom = 71.0
+text = "Go Outside"
+
+[node name="Sleep" type="Button" parent="CanvasLayer"]
+offset_left = 145.0
+offset_top = 1.0
+offset_right = 198.0
+offset_bottom = 33.0
+text = "Sleep"
+
+[connection signal="pressed" from="CanvasLayer/Pet" to="AnimatedSprite2D" method="_on_pet_pressed"]
+[connection signal="pressed" from="CanvasLayer/Feed" to="AnimatedSprite2D" method="_on_feed_pressed"]
+[connection signal="pressed" from="CanvasLayer/Drink" to="AnimatedSprite2D" method="_on_drink_pressed"]
+[connection signal="pressed" from="CanvasLayer/Bath" to="AnimatedSprite2D" method="_on_bath_pressed"]
+[connection signal="pressed" from="CanvasLayer/Sleep" to="AnimatedSprite2D" method="_on_sleep_pressed"]
