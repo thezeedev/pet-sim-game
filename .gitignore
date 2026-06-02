@@ -1,3 +1,17 @@
-# Godot 4+ specific ignores
+# Godot 4+
 .godot/
-/android/
+.import/
+export.cfg
+export_presets.cfg
+.mono/
+
+# Mono / C# (if ever used)
+*.sln
+*.csproj
+
+# Windows / OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
